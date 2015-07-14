@@ -1,0 +1,1 @@
+To run the tests included the libraries need to be added to the classpath (either in an IDE or command line).
