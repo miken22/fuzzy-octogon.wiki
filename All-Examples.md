@@ -1,3 +1,4 @@
+##General
 * [Learning the System](https://github.com/miken22/fuzzy-octogon/wiki/Using-the-Application)
 * [Supported Graph File Formats](https://github.com/miken22/fuzzy-octogon/wiki/Supported-Graph-File-Formats)
 
