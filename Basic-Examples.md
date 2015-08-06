@@ -1,5 +1,3 @@
-##Basic Usage
-
 In this section we will quickly cover some general ways to use the application. You are able to quickly write and run Java code within the editor without needing to worry about project setups or any main methods. We will show some quick examples below to illustrate this.
 
 ___
