@@ -6,6 +6,7 @@ ___
 
 ##Simple Examples
 * [Loading Graph Files](https://github.com/miken22/fuzzy-octogon/wiki/Loading-Graphs)
+* [Searching a Graph](https://github.com/miken22/fuzzy-octogon/wiki/Searching-a-Graph)
 
 ___
 
